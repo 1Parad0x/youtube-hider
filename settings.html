@@ -1,18 +1,27 @@
-<html lang="en">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Настройки расширения</title>
+    <meta charset="utf-8">
+    <title>YouTube Hider</title>
     <link rel="stylesheet" href="styles.css">
+    <script defer src="preferences.js"></script>
+    <script defer src="settings.js"></script>
 </head>
 <body>
-    <h1>Настройки</h1>
-    <label for="filterToggle">
-        <input type="checkbox" id="filterToggle">
-        Включить фильтрацию видео
-    </label>
-    <br>
-    <button id="saveSettings">Сохранить</button>
-    <script src="settings.js"></script>
+    <h1>YouTube Hider</h1>
+    <fieldset disabled>
+        <label class="row" for="filterToggle">
+            Скрывать просмотренные
+            <input id="filterToggle" type="checkbox" role="switch">
+        </label>
+        <div class="row">
+            <label for="threshold">Порог просмотра</label>
+            <output for="threshold"></output>
+        </div>
+        <input id="threshold" type="range" min="1" max="100" step="1">
+        <p>Видео скроется, если индикатор YouTube достиг этого порога. Без индикатора видео останется в ленте.</p>
+        <button id="reset">Сбросить настройки</button>
+    </fieldset>
+    <div role="status"></div>
 </body>
 </html>

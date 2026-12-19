@@ -1,85 +1,48 @@
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 20px;
-    background-color: #121212;
-    color: #e0e0e0;
-    line-height: 1.6;
+    width: 304px;
+    margin: 0;
+    padding: 20px;
+    background: #17151d;
+    color: #faf8ff;
+    font: 15px/1.5 system-ui, sans-serif;
+    accent-color: #c699ff;
 }
-
-h1 {
-    font-size: 2em;
-    margin-bottom: 20px;
-    color: #bb86fc;
-    text-shadow: 0 0 5px rgba(187, 134, 252, 0.3);
-}
-
-label {
-    display: block;
-    margin: 10px 0;
-    color: #bdbdbd;
-}
-
-input[type="checkbox"] {
-    margin-right: 10px;
+h1 { margin: 0 0 18px; font-size: 21px; color: #d3afff }
+fieldset { border: 0; padding: 0; margin: 0 }
+.row { display: flex; justify-content: space-between; align-items: center }
+label, input, button { cursor: pointer }
+label.row { padding-bottom: 16px; border-bottom: 1px solid #49414f; margin-bottom: 16px }
+input[type=checkbox] {
     appearance: none;
-    width: 20px;
-    height: 20px;
-    border-radius: 4px;
-    background-color: #212121;
-    border: 1px solid #424242;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    width: 42px;
+    height: 24px;
+    margin: 0;
+    border-radius: 20px;
+    background: #6a6471;
 }
-
-input[type="checkbox"]::before {
-    content: '\2713';
-    color: #bb86fc;
-    font-size: 16px;
-    transform: scale(0);
-    transition: transform 0.2s ease;
-    user-select: none;
+input[type=checkbox]::before {
+    content: "";
+    display: block;
+    margin: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    background: white;
 }
-
-input[type="checkbox"]:checked::before {
-   transform: scale(1);
-}
-
-input[type="number"] {
-  padding: 8px 12px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 16px;
-  width: 100px;
-  box-sizing: border-box;
-}
+input:checked { background: #c699ff }
+input:checked::before { transform: translateX(18px); background: #17151d }
+input[type=range] { width: 100%; margin: 12px 0 0 }
+output { color: #d3afff; font-weight: bold }
+p { color: #c9c4d2; font-size: 14px; margin: 10px 0 20px }
 button {
-    margin-top: 20px;
-    padding: 12px 24px;
-    background-color: #bb86fc;
-    color: #121212;
-    border: none;
+    background: #32283e;
+    color: #e3c9ff;
+    font: inherit;
+    border: 1px solid #6b5489;
     border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-    font-weight: 500;
+    padding: 9px;
+    width: 100%;
 }
-
-button:hover {
-    background-color: #9c5af1;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-}
-
-button:active {
-    transform: translateY(0);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-button:focus, input[type="checkbox"]:focus {
-    outline: 2px solid #7e3af2;
-    outline-offset: 2px;
-}
-
+button:hover { background: #483855 }
+:focus-visible { outline: 2px solid #fbd576; outline-offset: 3px }
+[role=status]:not(:empty) { margin-top: 12px; font-size: 14px }

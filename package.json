@@ -1,0 +1,10 @@
+{
+  "name": "youtube-hider",
+  "private": true,
+  "scripts": {
+    "verify": "node --test tests/*.test.cjs && node tests/extension.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

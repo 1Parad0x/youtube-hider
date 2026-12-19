@@ -1,0 +1,4 @@
+ytd-rich-item-renderer[data-yt-hider-hidden],
+ytd-compact-video-renderer[data-yt-hider-hidden] {
+    display: none !important;
+}
