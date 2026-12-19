@@ -4,9 +4,11 @@ This Chromium extension hides YouTube video cards when their visible watch progr
 
 ![Popup with filtering enabled at 10%](docs/popup.png)
 
-## Install from source
+## Install
 
-1. Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select this directory. No build is needed.
+Download [YouTube Hider 1.1.1](https://github.com/1Parad0x/youtube-hider/releases/tag/v1.1.1) and extract **youtube-hider-1.1.1.zip**, or clone this repository.
+
+1. Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`. No build is needed.
 2. Reload any YouTube tabs that were open during installation. Open the extension and turn on filtering.
 3. Set a threshold from 1 to 100%. At 50%, a video watched halfway is hidden. Settings apply to open tabs automatically. Reset turns filtering off and restores 10%.
 
