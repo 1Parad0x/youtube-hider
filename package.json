@@ -2,9 +2,13 @@
   "name": "youtube-hider",
   "private": true,
   "scripts": {
-    "verify": "node --test tests/*.test.cjs && node tests/extension.cjs"
+    "verify": "node --test tests/*.test.cjs && node tests/extension.cjs",
+    "package": "python3 package.py"
   },
   "devDependencies": {
     "playwright": "1.66.1"
-  }
+  },
+  "license": "MIT",
+  "description": "Filter YouTube video cards by watch progress in Chromium.",
+  "version": "1.1.1"
 }

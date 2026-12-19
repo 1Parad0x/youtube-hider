@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Hider",
-  "version": "1.1",
+  "version": "1.1.1",
   "description": "Скрывает карточки видео по индикатору просмотра на YouTube.",
   "permissions": ["storage"],
   "content_scripts": [

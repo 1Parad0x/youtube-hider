@@ -17,3 +17,9 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run verify
+      - run: npm run package
+      - name: Test the packaged extension
+        run: |
+          unzip -q dist/*.zip -d "$RUNNER_TEMP/extension"
+          cd "$RUNNER_TEMP/extension"
+          node "$GITHUB_WORKSPACE/tests/extension.cjs"
