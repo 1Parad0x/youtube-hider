@@ -17,6 +17,7 @@ function render(value) {
 }
 
 async function save(value) {
+    const focused = document.activeElement
     controls.disabled = true
     try {
         await chrome.storage.sync.set(value)
@@ -25,6 +26,8 @@ async function save(value) {
     } catch {
         render(saved)
         statusText.textContent = 'Не удалось сохранить. Повторите попытку.'
+    } finally {
+        if (controls.contains(focused)) focused.focus()
     }
 }
 

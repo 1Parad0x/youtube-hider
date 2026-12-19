@@ -14,11 +14,12 @@
             return null
         }
         const href = card.querySelector('a[href*="watch?v="]')?.getAttribute('href')
+        const videoId = href?.match(/[?&]v=([^&#]+)/)?.[1]
         const width = bar.style.width
         const old = previous.get(card)
         // A recycled card can briefly carry the previous video's progress.
-        const stale = old?.bar === bar && old.width === width && (old.stale || (old.href && old.href !== href))
-        previous.set(card, { bar, href, width, stale })
+        const stale = old?.bar === bar && old.width === width && (old.stale || (old.videoId && old.videoId !== videoId))
+        previous.set(card, { bar, videoId, width, stale })
         return stale ? null : percentage(width)
     }
 
